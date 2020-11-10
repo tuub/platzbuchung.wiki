@@ -1,5 +1,3 @@
-# Configuration
-
 | Option | Purpose| Example |
 |---|---|---|
 | APP_NAME | The title of the app | "Buchungssystem für Arbeitsplätze" |
