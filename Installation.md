@@ -12,7 +12,7 @@ Entry point for the application is `public/index.php`. Your webserver config sho
 
 First you install the application by running: composer install.
 
-You will then need to add an .env file with your configuration. A boilerplate config file is provided as .env.example. Just do a simple cp .env.example .env and tweak it to your needs. See [[Configuration]] for the juicy details.
+You will then need to add an .env file with your configuration. A boilerplate config file is provided as .env.example. Just do a simple `cp .env.example .env` and tweak the latter to your needs. See [[Configuration]] for the juicy details.
 
 After setting everything up, do this:
 
